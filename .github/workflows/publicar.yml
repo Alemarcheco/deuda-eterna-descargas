@@ -1,0 +1,30 @@
+name: Publicar versión
+# Sube a "Releases" los archivos de publicar/ (versión en publicar/version.txt)
+on:
+  push:
+    paths: ['publicar/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar huellas
+        run: |
+          V=$(tr -d '[:space:]' < publicar/version.txt)
+          echo "V=$V" >> "$GITHUB_ENV"
+          cd publicar && sha256sum -c *.sha256 && test -f deuda-eterna-$V.zip
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.V }}
+          name: Deuda Eterna ${{ env.V }}
+          target_commitish: main
+          body_path: publicar/notas.md
+          make_latest: 'true'
+          files: |
+            publicar/*.zip
+            publicar/*.sha256
+            publicar/*.apk
+            publicar/*.ipa

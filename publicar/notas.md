@@ -1,0 +1,3 @@
+- Arreglado: el turno se trababa cuando el FMI cobraba intereses al llegar a la deuda de $10,000 (no salía el botón para tirar los dados).
+- Primera versión de las apps de Android y iPhone: se unen por wifi a la partida en red de la PC.
+- Botón ACTUALIZAR en el menú de PC, Android y iPhone.
