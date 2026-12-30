@@ -1,2 +1,2 @@
-- Repaso completo del manual: subasta del embargo con ofertas que suben por turnos hasta que los demás se retiran (se puede pedir préstamo para pujar).
-- Corregidas la barrera proteccionista, la tarjeta ¡Desempleo! y el pago con oro de ¡Suben las manufacturas!.
+- Nuevo: jugar POR INTERNET, cada uno desde su casa, con PC, Android o iPhone. Toca JUGAR EN RED › POR INTERNET para abrir la sala (también desde el teléfono) y los demás entran con UNIRSE A UNA PARTIDA y el código de 4 letras.
+- Las apps mantienen la pantalla encendida durante el juego.
