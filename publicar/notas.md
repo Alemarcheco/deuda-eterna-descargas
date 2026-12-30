@@ -1,3 +1,3 @@
-- Tablero inclinado como en una mesa, con cámara que sigue a la ficha (se puede quitar en OPCIONES).
-- Industrias que crecen y echan humo, botas y sombrero animados, billetes al empezar.
-- Barra de camino a la victoria, tema de noche, aviso de amortizar, historia de la deuda y deshacer la última compra.
+- DESHACER LA ÚLTIMA COMPRA ahora es una regla de la casa, apagada por defecto (no está en el manual).
+- Arreglado el marco del tablero inclinado en pantallas pequeñas.
+- En las apps de Android y iPhone ya no aparece la opción "Pantalla completa" (siempre lo están).
