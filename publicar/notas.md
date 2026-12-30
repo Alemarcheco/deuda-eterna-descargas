@@ -1,3 +1,2 @@
-- En las partidas en red, la PC que crea la sala ya no puede jugar por los que están conectados desde su teléfono o su PC: cada uno juega por el suyo. Solo si alguien se desconecta aparecen "jugar aquí" y "que juegue la PC", para que la partida no se trabe.
-- Arreglado: a veces, por internet, al invitado se le perdía el botón de TIRAR DADOS y el turno se quedaba trabado. Ahora el botón vuelve solo si el toque no llega, y la PC repite el estado cada 5 segundos.
-- El cartel del turno ahora dice "Si quieres, invierte; luego lanza los dados" (invertir nunca es obligatorio).
+- Arreglado el actualizador de la PC (ACTUALIZAR.bat y el botón ACTUALIZAR del juego no funcionaban por un error en actualizar.py).
+- Incluye todo lo de la 1.4.2: cada uno juega por el suyo en red, y el botón del turno del invitado ya no se pierde por internet.
