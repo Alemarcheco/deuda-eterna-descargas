@@ -1,3 +1,3 @@
-- Chat en las partidas en red (wifi o internet): botón 💬 abajo a la derecha, con frases rápidas y emojis. Funciona entre PC, Android y iPhone.
-- Cartel grande cuando un equipo gana o pierde industrias.
-- La barrera proteccionista se ve mucho más grande en la casilla 20 mientras está puesta.
+- En las partidas en red, la PC que crea la sala ya no puede jugar por los que están conectados desde su teléfono o su PC: cada uno juega por el suyo. Solo si alguien se desconecta aparecen "jugar aquí" y "que juegue la PC", para que la partida no se trabe.
+- Arreglado: a veces, por internet, al invitado se le perdía el botón de TIRAR DADOS y el turno se quedaba trabado. Ahora el botón vuelve solo si el toque no llega, y la PC repite el estado cada 5 segundos.
+- El cartel del turno ahora dice "Si quieres, invierte; luego lanza los dados" (invertir nunca es obligatorio).
