@@ -1,3 +1,1 @@
-- Dados nuevos: ya no aparece la rayita ni se congela la animación.
-- La bandera del dueño se ve en el borde interno de cada casilla comprada, del ancho de la casilla.
-- Arreglo en el actualizador de la PC.
+- Arreglado: el panel del jugador en turno mostraba los dados de la última tirada de otro jugador (por ejemplo 3 dados cuando tú tiras con 2). Ahora coinciden siempre con los tuyos.
