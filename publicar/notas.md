@@ -1,1 +1,5 @@
-- Club de deudores: si quieres comprar (terreno, industrias o quitar la barrera) y no te alcanza el efectivo, ahora sale "Dinero insuficiente" y el botón sale sombreado. Antes el juego lo tomaba como un pago obligado y hacía perder a todos.
+- Al abrir el juego, si hay una versión nueva, te propone ACTUALIZAR AHORA o MÁS TARDE.
+- Carteles de seguridad antes de una compra que te deja sin dinero, en devaluación o embargo, y al salir de la partida.
+- Si una compra necesita préstamo, ahora puedes CANCELAR la compra.
+- Las estadísticas se guardan también en las partidas en red, en cada dispositivo.
+- Nuevo: aviso "¡Es tu turno!" con sonido y vibración, reacciones rápidas en el chat, billetes que vuelan, tarjetas que se voltean, fuegos artificiales y final especial de la Liberación, gráfica del dinero y la deuda al terminar, música latina de fondo (se apaga en OPCIONES) y partida guiada para quien juega por primera vez (también en AYUDA).
