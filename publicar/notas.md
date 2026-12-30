@@ -1,3 +1,3 @@
-- DESHACER LA ÚLTIMA COMPRA ahora es una regla de la casa, apagada por defecto (no está en el manual).
-- Arreglado el marco del tablero inclinado en pantallas pequeñas.
-- En las apps de Android y iPhone ya no aparece la opción "Pantalla completa" (siempre lo están).
+- Animación grande de la barrera proteccionista al ponerla y al quitarla, y una cinta arriba mientras está puesta.
+- Anuncios grandes para los demás efectos del juego (industrias, cobros, tarjetas…). Se tocan para saltarlos.
+- Nueva opción "Animaciones grandes" en OPCIONES.
