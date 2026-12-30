@@ -1,1 +1,2 @@
-- Arreglado: el panel del jugador en turno mostraba los dados de la última tirada de otro jugador (por ejemplo 3 dados cuando tú tiras con 2). Ahora coinciden siempre con los tuyos.
+- Repaso completo del manual: subasta del embargo con ofertas que suben por turnos hasta que los demás se retiran (se puede pedir préstamo para pujar).
+- Corregidas la barrera proteccionista, la tarjeta ¡Desempleo! y el pago con oro de ¡Suben las manufacturas!.
