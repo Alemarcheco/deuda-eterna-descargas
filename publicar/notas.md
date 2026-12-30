@@ -1,2 +1,3 @@
-- Arreglado el actualizador de la PC (ACTUALIZAR.bat y el botón ACTUALIZAR del juego no funcionaban por un error en actualizar.py).
-- Incluye todo lo de la 1.4.2: cada uno juega por el suyo en red, y el botón del turno del invitado ya no se pierde por internet.
+- Arreglado: en red, el invitado que jugaba después del jugador de la PC se quedaba sin botón y el turno se trababa.
+- Todos ven las ventanas y los botones del turno, pero solo el jugador al que le toca puede apretarlos; en los demás dispositivos salen sombreados.
+- Si un invitado conectado no responde en 90 segundos, la PC puede seguir por él ("jugar aquí" o "que juegue la PC").
