@@ -1,2 +1,3 @@
-- Nuevo: jugar POR INTERNET, cada uno desde su casa, con PC, Android o iPhone. Toca JUGAR EN RED › POR INTERNET para abrir la sala (también desde el teléfono) y los demás entran con UNIRSE A UNA PARTIDA y el código de 4 letras.
-- Las apps mantienen la pantalla encendida durante el juego.
+- Tablero inclinado como en una mesa, con cámara que sigue a la ficha (se puede quitar en OPCIONES).
+- Industrias que crecen y echan humo, botas y sombrero animados, billetes al empezar.
+- Barra de camino a la victoria, tema de noche, aviso de amortizar, historia de la deuda y deshacer la última compra.
