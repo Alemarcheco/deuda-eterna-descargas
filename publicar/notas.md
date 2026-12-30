@@ -1,3 +1,1 @@
-- Arreglado: en red, el invitado que jugaba después del jugador de la PC se quedaba sin botón y el turno se trababa.
-- Todos ven las ventanas y los botones del turno, pero solo el jugador al que le toca puede apretarlos; en los demás dispositivos salen sombreados.
-- Si un invitado conectado no responde en 90 segundos, la PC puede seguir por él ("jugar aquí" o "que juegue la PC").
+- Club de deudores: si quieres comprar (terreno, industrias o quitar la barrera) y no te alcanza el efectivo, ahora sale "Dinero insuficiente" y el botón sale sombreado. Antes el juego lo tomaba como un pago obligado y hacía perder a todos.
