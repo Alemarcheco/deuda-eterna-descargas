@@ -1,3 +1,3 @@
-- Animación grande de la barrera proteccionista al ponerla y al quitarla, y una cinta arriba mientras está puesta.
-- Anuncios grandes para los demás efectos del juego (industrias, cobros, tarjetas…). Se tocan para saltarlos.
-- Nueva opción "Animaciones grandes" en OPCIONES.
+- Chat en las partidas en red (wifi o internet): botón 💬 abajo a la derecha, con frases rápidas y emojis. Funciona entre PC, Android y iPhone.
+- Cartel grande cuando un equipo gana o pierde industrias.
+- La barrera proteccionista se ve mucho más grande en la casilla 20 mientras está puesta.
